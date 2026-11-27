@@ -10,8 +10,8 @@
 
 <p align="center">
   <a href="https://www.jaskron.com/">Website</a> •
-  <a href="https://www.linkedin.com/company/jaskron-secure-ops/">LinkedIn</a> •
-  <a href="mailto:operations@jaskron.com">Contact</a>
+  <a href="https://www.linkedin.com/in/jaskron-secure-ops/">LinkedIn</a> •
+  <a href="https://www.jaskron.com/contact">Contact</a>
 </p>
 
 ---
@@ -89,5 +89,4 @@ We believe capability grows through evidence, reflection, and repetition.
   <br>
   <a href="https://www.jaskron.com/">www.jaskron.com</a>
   <br>
-  <a href="mailto:operations@jaskron.com">operations@jaskron.com</a>
 </p>
